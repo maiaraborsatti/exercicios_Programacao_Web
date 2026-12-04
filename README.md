@@ -4,11 +4,9 @@ Repositório destinado à resolução e entrega da lista de exercícios final da
 
 ## 👥 Integrantes do grupo
 
-| Integrante | GitHub |
-|---|---|
-| Alvaro Giovanni | [@alvaroqzdev](https://github.com/alvaroqzdev) |
-| Geovana Messias | [@gehlopesmessias](https://github.com/gehlopesmessias) |
-| Kelvin Adriel | [@KelvinAdriel](https://github.com/KelvinAdriel) |
-| Maiara Borsatti | [@maiaraborsatti](https://github.com/maiaraborsatti) |
-| Walter Pereira | [@WalADs](https://github.com/WalADs) |
-| William Silva | [@williamsilvajj](https://github.com/williamsilvajj) |
+- **[Alvaro Giovanni](https://github.com/alvaroqzdev)**
+- **[Geovana Messias](https://github.com/gehlopesmessias)**
+- **[Kelvin Adriel](https://github.com/KelvinAdriel)**
+- **[Maiara Borsatti](https://github.com/maiaraborsatti)**
+- **[Walter Pereira](https://github.com/WalADs)**
+- **[William Silva](https://github.com/williamsilvajj)**
